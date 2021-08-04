@@ -4,5 +4,5 @@ Welcome to the wonderful world of Engineering at Enbala Power Networks LLC! We s
 
 #### ~~[What We Do](https://google.com)~~
 #### [How We Work](/greg-enbala/engineer-guidebook/wiki/how-we-work)
-#### ~~[Glossary Of Terms](https://google.com)~~
+#### [Glossary Of Terms](/greg-enbala/engineer-guidebook/wiki/glossary-of-terms)
 #### ~~[Other Helpful Things](https://google.com)~~
