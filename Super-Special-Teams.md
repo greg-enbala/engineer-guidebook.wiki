@@ -8,7 +8,7 @@
 * Greg Baraghimian
 
 ## Purpose
-To provide guidance and specification for our GraphQL API so that we can ensure a well-working and consistent GraphQL API for both our customers and internal team.
+To provide guidance, specification, and documentation for our GraphQL API so that we can ensure a well-working, consistent, and well documented GraphQL API for both our customers and internal team.
 
 ## How It Works
 * Stories get have their "API Review" status set to "Needs Review" as early in the process as possible.
