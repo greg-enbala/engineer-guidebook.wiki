@@ -3,6 +3,12 @@
 
 
 <dl>
+
+  
+  <dt><strong>Bidding</strong></dt>
+  <dd>Our collection of algorithms that takes in VPP events and available assets and attempts to solve the VPP event with the available assets. The successful output of bidding is control messages for assets.
+  </dd>
+
   <dt><strong>Customer Baseline (CBL)</strong></dt>
   <dd>We often need to determine how much energy our system caused to be used or saved, but after we take control it is very hard if not impossible to determine what _would_ have happened if we didn't take control. To solve this problem the industry has come up with some standard calculations that involve things like historical data and the weather to approximate what would have happened had we not taken control. These standard calculations are called Customer Baselines</dd>
 
@@ -33,6 +39,11 @@
   <dd>SCADA generally refers to an industrial computer that monitors and controls a process. In the case of the transmission and distribution elements of electrical utilities, SCADA will monitor substations, transformers, and other electrical assets.
 
   https://en.wikipedia.org/wiki/SCADA
+  </dd>
+
+
+  <dt><strong>Transactive Optimizer</strong></dt>
+  <dd>A marketing term for bidding. See: Bidding.
   </dd>
 
   <dt><strong>Uncontrolled Load</strong></dt>
