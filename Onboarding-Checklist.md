@@ -1,3 +1,5 @@
+<img width="600px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/washer.jpg" />
+
 ## Pre-work (by IT and Hiring Manager)
 
 - Hiring manager initiates 'New Hire' process through BambooHR and IT Service Desk
