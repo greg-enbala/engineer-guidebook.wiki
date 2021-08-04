@@ -12,6 +12,12 @@
   https://en.wikipedia.org/wiki/Distributed_generation
   </dd>
 
+  <dt><strong>IEC 104</strong></dt>
+  <dd>IEC IEC  60870-5-104  protocol  (aka  IEC  104)  is  a  part  of  IEC  Telecontrol  Equipment  and  Systems Standard IEC 60870-5 that provides a communication profile for sending basic telecontrol messages between two systems in electrical engineering and power system automation.
+
+  https://www.fit.vut.cz/research/publication-file/11570/TR-IEC104.pdf
+  </dd>
+
   <dt><strong>Photo Voltaic (PV)</strong></dt>
   <dd><img width="300px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/pv.jpg" />
 
