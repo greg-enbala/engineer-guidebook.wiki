@@ -6,4 +6,4 @@ Welcome to the wonderful world of Engineering at Enbala Power Networks LLC! We s
 #### [How We Work](../wiki/how-we-work)
 #### [Glossary Of Terms](../wiki/glossary-of-terms)
 #### [Super Special Teams](../wiki/super-special-teams)
-#### ~~[Other Helpful Things](https://google.com)~~
+#### [Our Git Workflow](../wiki/our-git-workflow)
