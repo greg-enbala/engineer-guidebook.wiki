@@ -1,3 +1,5 @@
+<img width="600px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/assembly-line.jpg" />
+
 # Agile process
 The communication and process management tool we use is Jira and  can be found here: [https://enbala.atlassian.net](https://enbala.atlassian.net).
 
