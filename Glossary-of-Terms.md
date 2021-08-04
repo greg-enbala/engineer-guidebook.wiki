@@ -1,4 +1,4 @@
-<img width="400px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/reading.jpg" />
+<img width="500px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/reading.jpg" />
 
 
 
