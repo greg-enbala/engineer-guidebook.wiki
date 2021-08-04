@@ -10,12 +10,36 @@
   <dd>Small grid connected energy generation and/or storage device.
 
   https://en.wikipedia.org/wiki/Distributed_generation
-
   </dd>
+
+  <dt><strong>Supervisory Control and Data Acquisition (SCADA)</strong></dt>
+  <dd>SCADA generally refers to an industrial computer that monitors and controls a process. In the case of the transmission and distribution elements of electrical utilities, SCADA will monitor substations, transformers, and other electrical assets.
+
+  https://en.wikipedia.org/wiki/SCADA
+  </dd>
+
+  <dt><strong>Uncontrolled Load</strong></dt>
+  <dd>An energy using asset that we cannot control. They send us telemetry and are useful for optimization and CBLs.</dd>
+
+  <dt><strong>Virtual End Node (VEN)</strong></dt>
+  <dd>Part of Open ADR. The Virtual End Nodes (VEN) are clients to one or more VTN and can be located one level below any of the suitable VTN locations. VENs can be simple devices like load controllers, thermostats or more powerful implementations like energy management systems or aggregator level control servers.
+  
+  https://www.openadr.org/certification-process
+  </dd>
+
+
   <dt><strong>Virtual Power Plant (VPP)</strong></dt>
   <dd>A virtual power plant is a cloud-based distributed power plant that aggregates the capacities of heterogeneous distributed energy resources (DER) for the purposes of enhancing power generation, as well as trading or selling power on the electricity market.
   
   https://en.wikipedia.org/wiki/Virtual_power_plant
-
   </dd>
+
+
+  <dt><strong>Virtual Top Node (VTN)</strong></dt>
+  <dd>Part of Open ADR. The Virtual Top Nodes (VTN) is an information exchange server. This server can be located at the highest infrastructure level (e.g. Utility Company), at an aggregator level, or at the managed facility. Each VTN can have 1-N VENs. Commonly VTNs are reasonably powerful computer systems.
+  
+  https://www.openadr.org/certification-process
+  </dd>
+
+
 </dl>
