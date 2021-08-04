@@ -10,3 +10,4 @@
 
 More Resources
 * [Our Git Workflow](../wiki/our-git-workflow)
+* [Our Git Workflow](../wiki/onboarding-checklist)
