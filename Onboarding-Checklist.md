@@ -1,4 +1,4 @@
-<img width="600px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/washer.jpg" />
+<img width="500px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/washer.jpg" />
 
 ## Pre-work (by IT and Hiring Manager)
 
