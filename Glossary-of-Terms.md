@@ -12,6 +12,10 @@
   https://en.wikipedia.org/wiki/Distributed_generation
   </dd>
 
+  <dt><strong>Enbala</strong></dt>
+  <dd>A portmanteau of Energy and Balance. Pronounce it Enbahluh or pay the price!
+  </dd>
+
   <dt><strong>IEC 104</strong></dt>
   <dd>IEC IEC  60870-5-104  protocol  (aka  IEC  104)  is  a  part  of  IEC  Telecontrol  Equipment  and  Systems Standard IEC 60870-5 that provides a communication profile for sending basic telecontrol messages between two systems in electrical engineering and power system automation.
 
