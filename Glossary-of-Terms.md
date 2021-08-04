@@ -12,6 +12,13 @@
   https://en.wikipedia.org/wiki/Distributed_generation
   </dd>
 
+  <dt><strong>Photo Voltaic (PV)</strong></dt>
+  <dd><img width="300px" src="https://raw.githubusercontent.com/greg-enbala/engineer-guidebook/main/images/pv.jpg" />
+
+  A solar panel asset.
+  </dd>
+  
+
   <dt><strong>Supervisory Control and Data Acquisition (SCADA)</strong></dt>
   <dd>SCADA generally refers to an industrial computer that monitors and controls a process. In the case of the transmission and distribution elements of electrical utilities, SCADA will monitor substations, transformers, and other electrical assets.
 
