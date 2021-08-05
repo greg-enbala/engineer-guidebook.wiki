@@ -11,4 +11,5 @@
 More Resources
 * [Our Git Workflow](../wiki/our-git-workflow)
 * [Onboarding Checklist](../wiki/onboarding-checklist)
+* [Engineer Hiring Process](../wiki/engineer-hiring-process)
 * [Code Documentation](https://enbala.dev/docs)
